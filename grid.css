@@ -1,0 +1,41 @@
+/* Mobile */
+.container {
+    display: grid;
+    grid-template-columns: repeat (1fr);
+    grid-template-rows: auto repeat(10, 50px);
+    gap: 10px;
+}
+
+.item {
+    background-color: rgb(224, 26, 33);
+    border: 1px solid black;
+    text-align: center;
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) {
+    .container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(5, 125px);
+        gap: 10px;
+    }
+    .item {
+        background-color: rgb(196, 193, 197);
+        border: 1px solid black;
+        text-align: center;
+    }
+
+/* Laptop */
+@media screen and (min-width: 1200px) {
+    .container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(20, 150px);
+        gap: 20px;
+    }
+    .item {
+        background-color: rgb(89, 102, 31);
+        border: 1px solid black;
+        text-align: center;
+    }
